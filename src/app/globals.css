@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 250 248 245;
+  --surface: 255 255 255;
+  --fg: 28 26 23;
+  --muted: 98 94 88;
+  --border: 228 223 215;
+  --accent: 168 74 36;
+  --accent-fg: 255 255 255;
+  color-scheme: light;
+}
+.dark {
+  --bg: 18 17 15;
+  --surface: 28 26 23;
+  --fg: 240 236 229;
+  --muted: 163 158 150;
+  --border: 52 49 44;
+  --accent: 232 148 106;
+  --accent-fg: 24 20 16;
+  color-scheme: dark;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-bg font-sans text-fg antialiased; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-accent; outline-style: solid; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+  }
+}
+
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .btn { @apply inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-medium transition; }
+  .btn-primary { @apply bg-accent text-accent-fg hover:opacity-90; }
+  .btn-ghost { @apply border border-border bg-surface text-fg hover:border-accent hover:text-accent; }
+}
