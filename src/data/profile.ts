@@ -16,15 +16,15 @@ export const profile: Profile = {
     "I'm looking for a mandatory end-of-studies internship (PFE) starting in February 2027, ideally in AI engineering, AI-powered software development, or full-stack engineering. I enjoy learning continuously and shipping practical work.",
   ],
   image: {
-    src: "/images/profile/avatar.png", // put your photo/avatar in public/images/profile/
+    src: "/images/profile/avatar.jpg",
     alt: "Portrait of Takoua Ayadi",
     objectPosition: "50% 30%",
     zoom: 1,
     shape: "circle",
   },
-  email: "", // e.g. "you@example.com"
-  githubUrl: "", // e.g. "https://github.com/your-username"
-  linkedinUrl: "", // e.g. "https://www.linkedin.com/in/your-handle"
+  email: "takoua.ayadi4@gmail.com", // e.g. "you@example.com"
+  githubUrl: "https://github.com/takoua174", // e.g. "https://github.com/your-username"
+  linkedinUrl: "https://www.linkedin.com/in/takwa-ayadi-301066310/", // e.g. "https://www.linkedin.com/in/your-handle"
   resumePath: "/resume.pdf",
   location: "Tunisia",
   availability: { open: true, label: "Open to PFE opportunities — February 2027" },

@@ -35,7 +35,10 @@ export const projects: Project[] = [
       "Multilingual functionality",
       "Recommendation system built with LightFM",
       "Azure Blob Storage integration",
-    ],
+    ],  mainImage: {
+    src: "/images/projects/ukla/logo-ukla.png",
+    alt: "Ukla logo",
+  },
   },
   {
     id: "gastevo",
@@ -57,6 +60,10 @@ export const projects: Project[] = [
       "Internationalization and testing",
       "CI/CD improvements and production maintenance",
     ],
+    mainImage: {
+      src: "/images/projects/gastevo/gastevo-logo.png",
+      alt: "Gastevo logo",
+    },
   },
   {
     id: "dentex",
@@ -69,7 +76,11 @@ export const projects: Project[] = [
     technologies: ["Python", "Deep Learning", "Computer Vision"],
     featured: true,
     status: "completed",
-  },
+    mainImage: {
+      src: "/images/projects/dentex/dentex.jpg",
+      alt: "DENTEX dental X-ray analysis",
+    },
+  },/*
   {
     id: "gitops-demo",
     slug: "gitops-demo",
@@ -81,5 +92,5 @@ export const projects: Project[] = [
     technologies: ["Kubernetes", "Argo CD", "GitOps", "Docker"],
     featured: false,
     status: "completed",
-  },
+  },*/
 ];
