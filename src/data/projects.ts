@@ -80,6 +80,27 @@ export const projects: Project[] = [
       src: "/images/projects/dentex/dentex.jpg",
       alt: "DENTEX dental X-ray analysis",
     },
+  },
+  {
+    id: "software-knowledge-graph",
+    slug: "software-knowledge-graph",
+    title: "Software Knowledge Graph",
+    shortDescription:
+      "A Semantic Web knowledge graph for developers, companies, programming languages, frameworks, projects and skills.",
+    fullDescription:
+      "Software Knowledge Graph models relationships across the software development ecosystem using RDF and OWL. It combines an ontology, a SKOS skills vocabulary, sample Turtle data, predefined SPARQL queries and SHACL validation, with a Python CLI for exploring and validating the graph.",
+    categories: ["Semantic Web", "Knowledge Graphs"],
+    technologies: ["Python", "RDFLib", "RDF", "OWL", "SKOS", "SPARQL", "SHACL", "pytest"],
+    githubUrl: "https://github.com/takoua174/software-knowledge-graph",
+    featured: false,
+    status: "completed",
+    keyFeatures: [
+      "OWL ontology for software developers and related entities",
+      "SKOS skills concept scheme and hierarchy",
+      "Five predefined SPARQL queries",
+      "SHACL validation with readable reports",
+      "CLI for graph statistics, queries, serialization and validation",
+    ],
   },/*
   {
     id: "gitops-demo",
